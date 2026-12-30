@@ -102,9 +102,7 @@ flowchart TD
 - Understand Linux services and logs.
 - Develop practical troubleshooting skills.
 
-## Important Note
 
-This is a learning and portfolio project running in a local Ubuntu WSL2 environment. Dashboard resource indicators are currently visual placeholders and are not connected to live system metrics.
 
 ## Author
 
