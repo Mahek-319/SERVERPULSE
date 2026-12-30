@@ -76,6 +76,20 @@ flowchart TD
     I --> J
 ```
 
+
+## Dashboard Preview
+
+### Overview
+![SERVERPULSE Dashboard](screenshots/dashboard-overview.webp)
+
+### Server Services
+![Server Services](screenshots/server-services.webp)
+
+### Administration Tools
+![Administration Tools](screenshots/administration-tools.webp)
+
+
+
 ## Environment
 
 - OS: Ubuntu 26.04 LTS
