@@ -1,4 +1,4 @@
->>>>>>> b281541 (remove animated logo from project)
+
 # SERVERPULSE
 
 ### Enterprise Linux Server Administration, Monitoring & Incident Management Lab
