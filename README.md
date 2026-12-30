@@ -1,8 +1,4 @@
 
-  <div align="center">
-
-<img src="screenshots/SERVERPULSE-logo-only.gif" width="100" alt="SERVERPULSE Animated Logo">
-
 # SERVERPULSE
 
 ### Enterprise Linux Server Administration, Monitoring & Incident Management Lab
