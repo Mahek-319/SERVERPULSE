@@ -20,7 +20,7 @@ SERVERPULSE is a hands-on Linux server administration project designed to practi
 
 This project demonstrates practical Linux administration tasks in an Ubuntu WSL2 lab environment, including user management, SSH configuration, Nginx web server setup, permissions, and system service checks.
 
-## ✨ Key Features
+##  Key Features
 
 | Feature | Description |
 |---|---|
@@ -33,7 +33,7 @@ This project demonstrates practical Linux administration tasks in an Ubuntu WSL2
 | Troubleshooting | Log inspection and issue investigation |
 | Backup & Recovery | Backup preparation and recovery practice |
 
-## 🖥️ Dashboard Gallery
+## Dashboard Gallery
 
 <div align="center">
 
@@ -51,7 +51,7 @@ This project demonstrates practical Linux administration tasks in an Ubuntu WSL2
 
 </div>
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 
 | Tool | Purpose |
 |---|---|
@@ -64,7 +64,7 @@ This project demonstrates practical Linux administration tasks in an Ubuntu WSL2
 | journalctl | Log analysis |
 | Git & GitHub | Version control |
 
-## 🏗️ Project Architecture
+## Project Architecture
 
 ```mermaid
 flowchart TD
