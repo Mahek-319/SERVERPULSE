@@ -1,32 +1,61 @@
 
-   # SERVERPULSE
+  <div align="center">
+
+<img src="screenshots/SERVERPULSE-logo-only.gif" width="420" alt="SERVERPULSE Animated Logo">
+
+# SERVERPULSE
+
 ### Enterprise Linux Server Administration, Monitoring & Incident Management Lab
 
-**Monitor. Manage. Troubleshoot.**
+**Monitor • Manage • Troubleshoot**
+
+![Linux](https://img.shields.io/badge/Linux-Ubuntu-8B5CF6?style=for-the-badge&logo=linux&logoColor=white)
+![Nginx](https://img.shields.io/badge/Web_Server-Nginx-EC4899?style=for-the-badge&logo=nginx&logoColor=white)
+![SSH](https://img.shields.io/badge/SSH-Administration-A78BFA?style=for-the-badge)
+![Environment](https://img.shields.io/badge/Environment-WSL2-7C3AED?style=for-the-badge)
+
+</div>
+
+---
+
+## 💜 About the Project
 
 SERVERPULSE is a hands-on Linux server administration project designed to practice essential Linux system administration, service management, server monitoring, security, and troubleshooting activities.
 
-## Project Overview
-
 This project demonstrates practical Linux administration tasks in an Ubuntu WSL2 lab environment, including user management, SSH configuration, Nginx web server setup, permissions, and system service checks.
 
-## Dashboard Preview
+## ✨ Key Features
 
-The project includes a web-based dashboard with a purple and neon-pink interface.
+| Feature | Description |
+|---|---|
+| User Management | Linux users and group administration |
+| Access Control | Sudo privileges and permissions |
+| SSH Administration | SSH server configuration checks |
+| Web Server | Nginx installation and hosting |
+| Service Management | systemctl service operations |
+| Monitoring | Server resource monitoring concepts |
+| Troubleshooting | Log inspection and issue investigation |
+| Backup & Recovery | Backup preparation and recovery practice |
 
-## Features
+## 🖥️ Dashboard Gallery
 
-- Linux user and group management
-- Sudo privileges and access control
-- Shared directory and file permissions
-- SSH server installation and configuration checks
-- Nginx web server installation and hosting
-- Linux service management using systemctl
-- Server resource monitoring concepts
-- Log inspection and troubleshooting practice
-- Backup and recovery preparation
+<div align="center">
 
-## Tools & Technologies
+### Dashboard Overview
+
+<img src="screenshots/dashboard-overview.webp" width="90%" alt="SERVERPULSE Dashboard Overview">
+
+### Server Services
+
+<img src="screenshots/server-services.webp" width="90%" alt="SERVERPULSE Server Services">
+
+### Administration Tools
+
+<img src="screenshots/administration-tools.webp" width="90%" alt="SERVERPULSE Administration Tools">
+
+</div>
+
+## 🛠️ Tools & Technologies
 
 | Tool | Purpose |
 |---|---|
@@ -34,28 +63,12 @@ The project includes a web-based dashboard with a purple and neon-pink interface
 | WSL2 | Linux lab environment |
 | Nginx | Web server |
 | OpenSSH | Remote administration |
-| Bash | Linux command-line operations |
+| Bash | Command-line operations |
 | systemctl | Service management |
 | journalctl | Log analysis |
 | Git & GitHub | Version control |
 
-## Project Structure
-
-```text
-enterprise-linux-operations-lab/
-├── backups/
-├── docs/
-├── logs/
-├── screenshots/
-├── scripts/
-├── index.html
-└── README.md
-```
-
-
-## Project Architecture
-
-The following architecture represents the SERVERPULSE Linux administration lab.
+## 🏗️ Project Architecture
 
 ```mermaid
 flowchart TD
@@ -75,19 +88,6 @@ flowchart TD
     H --> J
     I --> J
 ```
-
-
-## Dashboard Preview
-
-### Overview
-![SERVERPULSE Dashboard](screenshots/dashboard-overview.webp)
-
-### Server Services
-![Server Services](screenshots/server-services.webp)
-
-### Administration Tools
-![Administration Tools](screenshots/administration-tools.webp)
-
 
 
 ## Environment
@@ -117,4 +117,3 @@ This is a learning and portfolio project running in a local Ubuntu WSL2 environm
 ---
 
 *SERVERPULSE – Enterprise Linux Server Administration, Monitoring & Incident Management Lab.*
-
