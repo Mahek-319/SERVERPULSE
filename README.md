@@ -93,6 +93,7 @@ flowchart TD
 - Web Server: Nginx 1.28.3
 - Architecture: x86-64
 
+
 ## Learning Objectives
 
 - Understand Linux server administration.
