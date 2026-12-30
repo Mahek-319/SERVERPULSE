@@ -1,0 +1,10 @@
+# Private server configuration backups
+backups/
+
+# Temporary files
+*.swp
+*.swo
+*~
+
+# Log files
+logs/
