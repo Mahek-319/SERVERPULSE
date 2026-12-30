@@ -99,8 +99,8 @@ This is a learning and portfolio project running in a local Ubuntu WSL2 environm
 ## Author
 
 **Mahek Gupta**
-Cloud & DevOps Engineering
 
+Cloud & DevOps Engineering
 ---
 
 *SERVERPULSE – Enterprise Linux Server Administration, Monitoring & Incident Management Lab.*
