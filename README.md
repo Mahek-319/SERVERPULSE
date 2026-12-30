@@ -1,7 +1,7 @@
 
   <div align="center">
 
-<img src="screenshots/SERVERPULSE-logo-only.gif" width="6000" alt="SERVERPULSE Animated Logo">
+<img src="screenshots/SERVERPULSE-logo-only.gif" width="100" alt="SERVERPULSE Animated Logo">
 
 # SERVERPULSE
 
