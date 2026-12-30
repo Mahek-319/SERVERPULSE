@@ -1,5 +1,5 @@
 
-# SERVERPULSE
+   # SERVERPULSE
 ### Enterprise Linux Server Administration, Monitoring & Incident Management Lab
 
 **Monitor. Manage. Troubleshoot.**
@@ -100,7 +100,6 @@ This is a learning and portfolio project running in a local Ubuntu WSL2 environm
 
 **Mahek Gupta**
 
-Cloud & DevOps Engineering
 ---
 
 *SERVERPULSE – Enterprise Linux Server Administration, Monitoring & Incident Management Lab.*
