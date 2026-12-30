@@ -99,7 +99,6 @@ This is a learning and portfolio project running in a local Ubuntu WSL2 environm
 ## Author
 
 **Mahek Gupta**
-
 Cloud & DevOps Engineering
 
 ---
