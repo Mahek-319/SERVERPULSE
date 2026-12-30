@@ -1,4 +1,4 @@
-
+>>>>>>> b281541 (remove animated logo from project)
 # SERVERPULSE
 
 ### Enterprise Linux Server Administration, Monitoring & Incident Management Lab
@@ -14,7 +14,7 @@
 
 ---
 
-## 💜 About the Project
+##  About the Project
 
 SERVERPULSE is a hands-on Linux server administration project designed to practice essential Linux system administration, service management, server monitoring, security, and troubleshooting activities.
 
