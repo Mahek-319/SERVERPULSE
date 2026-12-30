@@ -102,9 +102,6 @@ This is a learning and portfolio project running in a local Ubuntu WSL2 environm
 
 Cloud & DevOps Engineering
 
-- GitHub: [Mahek-319](https://github.com/Mahek-319)
-- LinkedIn: [Mahek Gupta](https://www.linkedin.com/in/mahek-gupta-b834a8338/)
-
 ---
 
 *SERVERPULSE – Enterprise Linux Server Administration, Monitoring & Incident Management Lab.*
